@@ -2,7 +2,8 @@
 
 # 🐶 Problemática a Resolver
 
---En la actualidad, existen diversas razas de perros con características físicas muy variadas. Sin embargo, en muchos casos no se dispone de la información sobre la raza de un perro, especialmente cuando se trata de animales rescatados o sin documentación. Esta falta de identificación puede dificultar decisiones importantes relacionadas con su alimentación, cuidados veterinarios y comportamiento esperado según su genética.
+En la actualidad, existen diversas razas de perros con características físicas muy variadas. Sin embargo, en muchos casos no se dispone de la información sobre la raza de un perro, especialmente cuando se trata de animales rescatados o sin documentación. Esta falta de identificación puede dificultar decisiones importantes relacionadas con su alimentación, cuidados veterinarios y comportamiento esperado según su genética.
+
 ---
 
 Contar con una herramienta que permita predecir la raza de un perro a partir de información básica como su tamaño y peso, puede convertirse en un apoyo útil para organizaciones de adopción, veterinarios y cuidadores.
